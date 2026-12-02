@@ -40,7 +40,7 @@ python gui.py
 ## Command-line alternative
 ```powershell
 python app.py --input inputs/photo.jpg --output outputs/photo_4x.png
-``
+```
 Optional flags: `--model weights/RealESRGAN_x4plus.pth` and `--tile 256`.
 
 ## Screenshots for your portfolio
